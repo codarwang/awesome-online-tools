@@ -190,7 +190,7 @@
     "name": "Online Ctrl+H",
     "pricing": "Free",
     "url": "https://ctrlh.pages.dev/"
-  },  
+  },
   {
     "category": "PDF Tools",
     "description": "Online PDF toolset to merge, split, compress, convert and sign PDF files, used by hundreds of millions monthly.",
@@ -1357,7 +1357,15 @@
     "featured": false,
     "name": "Metric Conversions",
     "pricing": "Free",
-    "url": "https://www.metric-conversions.org/" }, { "category": "Calculator Tools", "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.", "featured": false, "name": "Navy Body Fat Calculator", "pricing": "Free", "url": "https://navybodyfatcalculator.com/"
+    "url": "https://www.metric-conversions.org/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
+    "featured": false,
+    "name": "Navy Body Fat Calculator",
+    "pricing": "Free",
+    "url": "https://navybodyfatcalculator.com/"
   },
   {
     "category": "Calculator Tools",
@@ -1429,7 +1437,15 @@
     "featured": false,
     "name": "Quizlet",
     "pricing": "Freemium",
-    "url": "https://quizlet.com/" }, { "category": "Education Tools", "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.", "featured": false, "name": "Simplify Radicals Calculator", "pricing": "Free", "url": "https://simplifyradicalscalculator.com/"
+    "url": "https://quizlet.com/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.",
+    "featured": false,
+    "name": "Simplify Radicals Calculator",
+    "pricing": "Free",
+    "url": "https://simplifyradicalscalculator.com/"
   },
   {
     "category": "Color Tools",
@@ -1446,5 +1462,13 @@
     "name": "Adobe Color",
     "pricing": "Free",
     "url": "https://color.adobe.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "AI photo enhancer that unblurs photos, removes backgrounds for transparent PNGs, changes backgrounds, and upscales images 2x to 4x online.",
+    "featured": false,
+    "name": "Picgrow",
+    "pricing": "Free",
+    "url": "https://picgrow.com/"
   }
 ]
